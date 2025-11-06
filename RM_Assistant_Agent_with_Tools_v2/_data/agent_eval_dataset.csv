@@ -1,0 +1,78 @@
+inputs,expectations
+"{
+  ""request"": {
+    ""top_p"": null,
+    ""tool_choice"": null,
+    ""max_output_tokens"": null,
+    ""context"": {
+      ""conversation_id"": ""68bde431-bc8c-4e00-9383-3cdf3e54db64"",
+      ""user_id"": ""christian.godi@databricks.com""
+    },
+    ""parallel_tool_calls"": null,
+    ""temperature"": null,
+    ""tools"": null,
+    ""store"": null,
+    ""text"": null,
+    ""reasoning"": null,
+    ""custom_inputs"": null,
+    ""stream"": null,
+    ""metadata"": null,
+    ""user"": null,
+    ""input"": [
+      {
+        ""status"": null,
+        ""content"": ""what is the Expension ration for Global Growth Fund?"",
+        ""role"": ""user"",
+        ""type"": ""message""
+      },
+      {
+        ""status"": null,
+        ""content"": [
+          {
+            ""text"": ""<think>The question asks for the \""Expension ration\"" (interpreted as \""expense ratio\"") for the Global Growth Fund. Among the provided possible sources, the summary for UT01 (Global Growth Fund) specifically mentions an expense ratio of 1.49%. Therefore, the search should focus on confirming and extracting this value from the UT01 document.\n\nSearching ut_pdf_docs_vs_index...\n\nThe user is asking for the \""Expension ration\"" for the Global Growth Fund. Based on context and common financial terminology, this likely refers to the \""expense ratio,\"" which is a standard metric for mutual funds and unit trusts. I will confirm this interpretation and provide the expense ratio for the Global Growth Fund as found in the search results.\n\nFrom the search results, the Global Growth Fund is described in the chunk from UT01. The summary states: \""The fund has a high risk rating of 5 and an expense ratio of 1.49%.\"" This matches the likely intent of the user's question.\n\nI will provide a direct answer, stating the expense ratio for the Global Growth Fund is 1.49%.\n\n\n\nVerifying knowledge sources ...\n</think>The expense ratio for the Global Growth Fund is 1.49%.[^dkfI-1]\n\n[^dkfI-1]: The fund has a high risk rating of 5 and an expense ratio of 1.49%, making it suitable for investors with a high risk tolerance seeking long-term capital growth. [UT01.pdf](/ajax-api/2.0/fs/files/Volumes/cg_dbdemos/rm_agent_v2/ut_docs/UT01.pdf)"",
+            ""type"": ""output_text""
+          }
+        ],
+        ""role"": ""assistant"",
+        ""type"": ""message""
+      },
+      {
+        ""status"": null,
+        ""content"": ""what is the platform fee for this fund?"",
+        ""role"": ""user"",
+        ""type"": ""message""
+      }
+    ],
+    ""truncation"": null
+  }
+}",	
+"{
+  ""request"": {
+    ""top_p"": null,
+    ""tool_choice"": null,
+    ""max_output_tokens"": null,
+    ""context"": {
+      ""conversation_id"": ""68bde431-bc8c-4e00-9383-3cdf3e54db64"",
+      ""user_id"": ""christian.godi@databricks.com""
+    },
+    ""parallel_tool_calls"": null,
+    ""temperature"": null,
+    ""tools"": null,
+    ""store"": null,
+    ""text"": null,
+    ""reasoning"": null,
+    ""custom_inputs"": null,
+    ""stream"": null,
+    ""metadata"": null,
+    ""user"": null,
+    ""input"": [
+      {
+        ""status"": null,
+        ""content"": ""what is the Expension ration for Global Growth Fund?"",
+        ""role"": ""user"",
+        ""type"": ""message""
+      }
+    ],
+    ""truncation"": null
+  }
+}"	
